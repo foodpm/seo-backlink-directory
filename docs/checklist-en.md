@@ -6,7 +6,7 @@ Copy this into Notion, Obsidian, or any Markdown note and tick items off. Aim fo
 
 Use four statuses only: Submitted / Live / Rejected / Needs manual follow-up.
 
-## 01 Directories / AI Navigation (29)
+## 01 Directories / AI Navigation (30)
 
 - [ ] 001 aisotools — https://aisotools.com/
 - [ ] 002 ainavbar — https://ainavbar.ai/
@@ -37,6 +37,7 @@ Use four statuses only: Submitted / Live / Rejected / Needs manual follow-up.
 - [ ] 027 Lead.dev — https://lead.dev/dashboard/products
 - [ ] 028 Sopilot — https://sopilot.net/zh/submitdir
 - [ ] 029 Google Form entry — https://docs.google.com/forms/d/e/1FAIpQLSeuaZvj-s7KkI5Zp41q9LX0i9suH61c7JR2qe6sBdDtP9r9Sg/viewform
+- [ ] 105 CodeTrendy — https://codetrendy.com/
 
 ## 02 Product Launch Platforms (12)
 

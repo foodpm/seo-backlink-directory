@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-一份可直接照着做的 SEO 外链资源清单。收录 **104 个站点**（由 **110 条链接**去重合并而来），按 6 类用途整理，每条都给出可点击网址和一句话说明。
+一份可直接照着做的 SEO 外链资源清单。收录 **105 个站点**（由 **110 条链接**去重合并而来），按 6 类用途整理，每条都给出可点击网址和一句话说明。
 
 ## 数据来源
 
@@ -17,7 +17,7 @@
 
 ## 目录
 
-- [01 目录站 / AI 导航（29）](#cat-01)
+- [01 目录站 / AI 导航（30）](#cat-01)
 - [02 新品发布平台（12）](#cat-02)
 - [03 内容与社区平台（22）](#cat-03)
 - [04 外链聚合清单（17）](#cat-04)
@@ -25,9 +25,9 @@
 - [06 品牌页 / 顺手能挂链接（13）](#cat-06)
 - [勾选清单 Checklist](docs/checklist-zh.md)
 
-共 **104** 个站点。分类依据是**提交成本**和**能拿到什么**：目录站填表等审核；发布平台做一次性曝光；内容社区需要先写有用的东西；聚合清单用来筛选目标；付费平台买量和速度；品牌页占住品牌词。
+共 **105** 个站点。分类依据是**提交成本**和**能拿到什么**：目录站填表等审核；发布平台做一次性曝光；内容社区需要先写有用的东西；聚合清单用来筛选目标；付费平台买量和速度；品牌页占住品牌词。
 
-## 01 目录站 / AI 导航（29）
+## 01 目录站 / AI 导航（30）
 
 <a id="cat-01"></a>
 
@@ -62,6 +62,7 @@
 | 9sites | [9sites.net](https://www.9sites.net/) | 人工编辑的网页目录，免费收录 |
 | Idoras | [idoras.com](https://idoras.com/backlink-generator) | 外链生成器 |
 | Lead.dev | [lead.dev](https://lead.dev/dashboard/products) | 产品展示 |
+| CodeTrendy | [codetrendy.com](https://codetrendy.com/) | 新创业项目、开发者工具和在线产品目录；需审核；免费收录需在自己网站挂徽章并排队一周以上，付费 $19 起 |
 | Sopilot | [sopilot.net](https://sopilot.net/zh/submitdir) | 目录站聚合提交入口 |
 | Google Form 类入口 | [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSeuaZvj-s7KkI5Zp41q9LX0i9suH61c7JR2qe6sBdDtP9r9Sg/viewform) | 部分目录站用 Google Form 收集提交 |
 
