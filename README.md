@@ -51,6 +51,7 @@
 | Ignlab Launch | [launch.ignlab.net](https://launch.ignlab.net/submit.html) | 提交后进入审核队列 |
 | Joinly | [joinly.xyz](https://joinly.xyz/submit-startup) | 提交后待审核 |
 | FutureTools | [futuretools.io](https://www.futuretools.io/submit-a-tool) | Matt Wolfe 旗下的 AI 工具站，可提交收录 |
+| Tool Index | [toolindex.net](https://toolindex.net/submit) | AI 工具、SaaS 和开发者软件目录，添加回链可免费收录 |
 | StartupStash | [startupstash.com](https://startupstash.com/add-listing/) | 创业工具目录站，开放收录申请 |
 | AI Toolnet | [aitoolnet.com](https://www.aitoolnet.com/submit) | AI 工具目录站，开放提交 |
 | AI Just Works | [aijustworks.com](https://aijustworks.com/product/submit) | 人工逐条审核的 AI 工具目录，两分钟可提交 |
