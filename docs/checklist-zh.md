@@ -6,7 +6,7 @@
 
 状态建议只用四种：已提交待审核 / 已上线 / 被拒 / 需人工处理。
 
-## 01 目录站 / AI 导航（29）
+## 01 目录站 / AI 导航（30）
 
 - [ ] 001 aisotools — https://aisotools.com/
 - [ ] 002 ainavbar — https://ainavbar.ai/
@@ -37,6 +37,7 @@
 - [ ] 027 Lead.dev — https://lead.dev/dashboard/products
 - [ ] 028 Sopilot — https://sopilot.net/zh/submitdir
 - [ ] 029 Google Form 类入口 — https://docs.google.com/forms/d/e/1FAIpQLSeuaZvj-s7KkI5Zp41q9LX0i9suH61c7JR2qe6sBdDtP9r9Sg/viewform
+- [ ] 105 CodeTrendy — https://codetrendy.com/
 
 ## 02 新品发布平台（12）
 
