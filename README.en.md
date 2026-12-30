@@ -2,7 +2,7 @@
 
 [中文](README.md)
 
-A practical, ready-to-use list of SEO backlink resources. **104 sites** (deduplicated from **110 links**), organized into 6 categories, each with a clickable URL and a one-line description.
+A practical, ready-to-use list of SEO backlink resources. **105 sites** (104 deduplicated from **110 links**, plus one community entry), organized into 6 categories, each with a clickable URL and a one-line description.
 
 ## Data source
 
@@ -17,7 +17,7 @@ Note: the SEO backlink data is not a standalone Git repository. It is a public l
 
 ## Contents
 
-- [01 Directories / AI navigation (29)](#cat-01)
+- [01 Directories / AI navigation (30)](#cat-01)
 - [02 Product launch platforms (12)](#cat-02)
 - [03 Content & community platforms (22)](#cat-03)
 - [04 Backlink aggregator lists (17)](#cat-04)
@@ -25,9 +25,9 @@ Note: the SEO backlink data is not a standalone Git repository. It is a public l
 - [06 Brand pages / easy placements (13)](#cat-06)
 - [Submission checklist](docs/checklist-en.md)
 
-**104 sites** in total. Categories are based on **submission cost** and **what you get**: directories mean a form and a review; launch platforms offer one-shot exposure; content communities require useful writing first; aggregator lists help you shortlist; paid platforms sell volume and speed; brand pages occupy brand keywords.
+**105 sites** in total. Categories are based on **submission cost** and **what you get**: directories mean a form and a review; launch platforms offer one-shot exposure; content communities require useful writing first; aggregator lists help you shortlist; paid platforms sell volume and speed; brand pages occupy brand keywords.
 
-## 01 Directories / AI Navigation (29)
+## 01 Directories / AI Navigation (30)
 
 <a id="cat-01"></a>
 
@@ -64,6 +64,7 @@ Create an account, fill in your product name, URL, and a one-line description, t
 | Lead.dev | [lead.dev](https://lead.dev/dashboard/products) | Product showcase |
 | Sopilot | [sopilot.net](https://sopilot.net/zh/submitdir) | Aggregated directory submission entry |
 | Google Form entry | [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSeuaZvj-s7KkI5Zp41q9LX0i9suH61c7JR2qe6sBdDtP9r9Sg/viewform) | Some directories collect submissions through a Google Form |
+| Altworthy | [altworthy.com/submit](https://altworthy.com/submit) | Independent software directory. Free review after email sign-in and domain verification. No backlink required. Product links use nofollow. |
 
 ## 02 Product Launch Platforms (12)
 
